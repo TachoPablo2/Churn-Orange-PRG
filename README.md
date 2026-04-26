@@ -13,4 +13,6 @@ Para ejecutar y reproducir el flujo de trabajo, sigue estos sencillos pasos:
 
 ## Vídeo de demostración
 
-Como medida de seguridad para evitar "efectos demo" durante la defensa y demostrar la completa operatividad del flujo y sus nodos, se incluye el archivo de video en el repositorio.
+Como medida de seguridad para evitar "efectos demo" durante la defensa y demostrar la completa operatividad del flujo y sus nodos, se incluye el archivo de video en esta carpeta de Google Drive.
+
+https://drive.google.com/drive/folders/1sORPNuyQPy1X1aeiWSyCEUWqpKkIFP4c?usp=sharing
